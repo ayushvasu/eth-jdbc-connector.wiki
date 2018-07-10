@@ -15,8 +15,7 @@ Clauses supported with smart contract query are :
 
 To create the Java Wrapper class you need to follow these steps
 
-### 1. CREATE API AND BINARY
--------------------------------
+## 1. CREATE API AND BINARY
 
 To generate the wrapper code, compile your smart contract:
 
@@ -24,8 +23,7 @@ Code snippet-
 
     $ solc --bin --abi --optimize --overwrite -o <outputDirectory> <solCFileName>
 
-### 2. CREATE JAVA WRAPPER
--------------------------------
+## 2. CREATE JAVA WRAPPER
 
 Then generate the wrapper code using web3j’s [Command Line Tools:](https://web3j.readthedocs.io/en/latest/command_line.html)
 
@@ -42,13 +40,9 @@ Code snippet-
 
     DEPLOY SMARTCONTRACT '<classpath_wrapper_classpath>'(<parameterList>) AND WITHASYNC true
 
-**Note:-**
+**Note:** "AND WITHASYNC true" is optional, if true, will return the compatible future else it will return object value which contains address of smart contract.
 
-    "AND WITHASYNC true" is optional, if true, will return the compatible future else it will return object value which contains address of smart contract.
-
-**Note:-**
-
-    <classpath_wrapper_class> should be the classpath of the wrapper class and it should be included in classpath of you project.
+**Note:** <classpath_wrapper_class> should be the classpath of the wrapper class and it should be included in classpath of you project.
 
 **Examples:**
 
@@ -79,9 +73,7 @@ Code snippet-
 
     CALL <funtionName> (<parameterList>) USE SMARTCONTRACT '<classpath_wrapper_classpath>' WITH ADDRESS '<smartcontract_address_in_BlockChain>' AND WITHASYNC true
 
-**Note:-**
-
-    "AND WITHASYNC true" is optional, if true, will return the compatible future else it will return object value.
+**Note:** "AND WITHASYNC true" is optional, if true, will return the compatible future else it will return object value.
 
 
 **Examples:**
@@ -121,6 +113,4 @@ Code snippet:
 | List 		| [comma_seperated_parameters]      |    <'datatype'>[] | [1,2,3] / <'INTEGER'>[]|
 
 
-**Note:-**
-
-   Empty list should contains the type of the list, passed as string in angular braces.
+**Note:** Empty list should contains the type of the list, passed as string in angular braces.
