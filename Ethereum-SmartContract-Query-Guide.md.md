@@ -32,7 +32,7 @@ Then generate the wrapper code using web3j’s [Command Line Tools:](https://web
 
 Now you can and deploy your smart contract:
 
-    DEPLOY SMARTCONTRACT '<classpath_wrapper_classpath>'(<parameterList>) AND WITHASYNC true
+    DEPLOY SMARTCONTRACT '<classpath_wrapper_classpath>'(<[parameterList](https://github.com/ayushvasu/eth-jdbc-connector/wiki/Ethereum-SmartContract-Query-Guide.md#parameter-list)>) AND WITHASYNC true
 
 **Note:** "AND WITHASYNC true" is optional, if true, will return the compatible future else it will return object value which contains address of smart contract.
 
@@ -61,7 +61,7 @@ Now you can and deploy your smart contract:
 
 Now you can and call any of your smart contract function:
 
-    CALL <funtionName> (<parameterList>) USE SMARTCONTRACT '<classpath_wrapper_classpath>' WITH ADDRESS '<smartcontract_address_in_BlockChain>' AND WITHASYNC true
+    CALL <funtionName> (<[parameterList](https://github.com/ayushvasu/eth-jdbc-connector/wiki/Ethereum-SmartContract-Query-Guide.md#parameter-list)>) USE SMARTCONTRACT '<classpath_wrapper_classpath>' WITH ADDRESS '<smartcontract_address_in_BlockChain>' AND WITHASYNC true
 
 **Note:** "AND WITHASYNC true" is optional, if true, will return the compatible future else it will return object value.
 
@@ -91,14 +91,18 @@ Now you can and call any of your smart contract function:
 
 ### Parameter List
 
+Comma separated values
+
 | DataType      | Parameter     | Empty  | Example       |
 | ------------- |:-------------:| :-----:| ------------: |
 | String        | '\<string\>'  |  ''    | 'NewContract' |
 | Integer       | \<value\>     |  0     |  123          |
-| Biginteger    | \<value\>     |  0     |  123          |
-| Boolean 	| \<value\>     |  NA    |  true/false   |
+| BIGINTEGER    | \<value\>     |  0     |  123          |
+| BOOLEAN 	| \<value\>     |  NA    |  true/false   |
 | Bytes 	| HEX('<HEX_VALUE>') | HEX('')  | HEX('0x123') |
 | List 		| [comma_seperated_parameters]      |    <'datatype'>[] | [1,2,3] / <'INTEGER'>[]|
 
 
 **Note:** Empty list should contains the type of the list, passed as string in angular braces.
+
+**Note:** List should contains same type of data value.
