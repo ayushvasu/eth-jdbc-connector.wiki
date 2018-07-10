@@ -19,15 +19,11 @@ To create the Java Wrapper class you need to follow these steps
 
 To generate the wrapper code, compile your smart contract:
 
-Code snippet-
-
     $ solc --bin --abi --optimize --overwrite -o <outputDirectory> <solCFileName>
 
 ## 2. CREATE JAVA WRAPPER
 
 Then generate the wrapper code using web3j’s [Command Line Tools:](https://web3j.readthedocs.io/en/latest/command_line.html)
-
-Code snippet-
 
     $ web3j solidity generate <inputDirectory>/<filename>.bin <inputDirectory>/<filename>.abi -o <DEV_HOME>/src/main/java -p <packageName>
 
@@ -36,8 +32,6 @@ Code snippet-
 
 Now you can and deploy your smart contract:
 
-Code snippet-
-
     DEPLOY SMARTCONTRACT '<classpath_wrapper_classpath>'(<parameterList>) AND WITHASYNC true
 
 **Note:** "AND WITHASYNC true" is optional, if true, will return the compatible future else it will return object value which contains address of smart contract.
@@ -45,8 +39,6 @@ Code snippet-
 **Note:** <classpath_wrapper_class> should be the classpath of the wrapper class and it should be included in classpath of you project.
 
 **Examples:**
-
-Code snippet:
 
     String url = "jdbc:blkchn:ethereum://127.0.0.1:8545";
     String driverClass = "com.impetus.eth.jdbc.EthDriver";
@@ -69,16 +61,12 @@ Code snippet:
 
 Now you can and call any of your smart contract function:
 
-Code snippet-
-
     CALL <funtionName> (<parameterList>) USE SMARTCONTRACT '<classpath_wrapper_classpath>' WITH ADDRESS '<smartcontract_address_in_BlockChain>' AND WITHASYNC true
 
 **Note:** "AND WITHASYNC true" is optional, if true, will return the compatible future else it will return object value.
 
 
 **Examples:**
-
-Code snippet:
 
     String query = "CALL <functionName> (<parameterList>) USE SMARTCONTRACT '<classpath_wrapper_classpath>' WITH ADDRESS '<smartcontract_address_in_BlockChain>' AND WITHASYNC true";
     Class.forName(driverClass);
