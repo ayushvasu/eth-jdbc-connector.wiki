@@ -32,7 +32,7 @@ Then generate the wrapper code using web3j’s [Command Line Tools:](https://web
 
 Now you can and deploy your smart contract:
 
-    DEPLOY SMARTCONTRACT '<classpath_wrapper_classpath>'(<[parameterList](https://github.com/ayushvasu/eth-jdbc-connector/wiki/Ethereum-SmartContract-Query-Guide.md#parameter-list)>) AND WITHASYNC true
+    DEPLOY SMARTCONTRACT '<classpath_java_wrapper>'(<parameterList>) AND WITHASYNC true
 
 **Note:** "AND WITHASYNC true" is optional, if true, will return the compatible future else it will return object value which contains address of smart contract.
 
@@ -42,7 +42,7 @@ Now you can and deploy your smart contract:
 
     String url = "jdbc:blkchn:ethereum://127.0.0.1:8545";
     String driverClass = "com.impetus.eth.jdbc.EthDriver";
-    String query = "DEPLOY SMARTCONTRACT '<classpath_wrapper_classpath>'(<parameterList>)";
+    String query = "DEPLOY SMARTCONTRACT '<classpath_java_wrapper>'(<parameterList>)";
     Class.forName(driverClass);
     Properties prop = new Properties();
     prop.put(DriverConstants.KEYSTORE_PATH,"/home/<path>");
@@ -61,14 +61,14 @@ Now you can and deploy your smart contract:
 
 Now you can and call any of your smart contract function:
 
-    CALL <funtionName> (<[parameterList](https://github.com/ayushvasu/eth-jdbc-connector/wiki/Ethereum-SmartContract-Query-Guide.md#parameter-list)>) USE SMARTCONTRACT '<classpath_wrapper_classpath>' WITH ADDRESS '<smartcontract_address_in_BlockChain>' AND WITHASYNC true
+    CALL <funtionName> (<parameterList>) USE SMARTCONTRACT '<classpath_java_wrapper>' WITH ADDRESS '<smartcontract_address_in_BlockChain>' AND WITHASYNC true
 
 **Note:** "AND WITHASYNC true" is optional, if true, will return the compatible future else it will return object value.
 
 
 **Examples:**
 
-    String query = "CALL <functionName> (<parameterList>) USE SMARTCONTRACT '<classpath_wrapper_classpath>' WITH ADDRESS '<smartcontract_address_in_BlockChain>' AND WITHASYNC true";
+    String query = "CALL <functionName> (<parameterList>) USE SMARTCONTRACT '<classpath_java_wrapper>' WITH ADDRESS '<smartcontract_address_in_BlockChain>' AND WITHASYNC true";
     Class.forName(driverClass);
     Properties prop = new Properties();
     prop.put(DriverConstants.KEYSTORE_PATH,"/home/<path>");
@@ -91,7 +91,9 @@ Now you can and call any of your smart contract function:
 
 ### Parameter List
 
-Comma separated values
+Comma separated values.
+
+Support types
 
 | DataType      | Parameter     | Empty  | Example       |
 | ------------- |:-------------:| :-----:| ------------: |
@@ -100,9 +102,9 @@ Comma separated values
 | BIGINTEGER    | \<value\>     |  0     |  123          |
 | BOOLEAN 	| \<value\>     |  NA    |  true/false   |
 | Bytes 	| HEX('<HEX_VALUE>') | HEX('')  | HEX('0x123') |
-| List 		| [comma_seperated_parameters]      |    <'datatype'>[] | [1,2,3] / <'INTEGER'>[]|
+| List 		| [comma_seperated_parameters]      |    <'DataType'>[] | [1,2,3] / <'INTEGER'>[]|
 
 
 **Note:** Empty list should contains the type of the list, passed as string in angular braces.
 
-**Note:** List should contains same type of data value.
+**Note:** List should contains same type of data values.
