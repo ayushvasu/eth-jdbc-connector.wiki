@@ -111,14 +111,16 @@ Code snippet:
 
 ### Parameter List
 
-| DataType      | Parameter     | Empty  | Example |
-| ------------- |:-------------:| :-----:| ------: |
-| String      		      | '<string>' | ''    | 'NewContract' |
-| [Integer,BIGINTEGER,NUMBER] | <value>    |   0   | 123 |
-| Bytes 		      | HEX('<HEX_VALUE>') | HEX('')  | HEX('0x123') |
-| List 			      | [<comma_seperated_parameters>]      |    <'<DATA_TYPE>'>[] | [1,2,3] / <'INTEGER'>[]|
+| DataType      | Parameter     | Empty  | Example       |
+| ------------- |:-------------:| :-----:| ------------: |
+| String        | '\<string\>'  |  ''    | 'NewContract' |
+| Integer       | \<value\>     |  0     |  123          |
+| BIGINTEGER    | \<value\>     |  0     |  123          |
+| NUMBER 	| \<value\>     |  0     |  123          |
+| Bytes 	| HEX('<HEX_VALUE>') | HEX('')  | HEX('0x123') |
+| List 		| [comma_seperated_parameters]      |    <'datatype'>[] | [1,2,3] / <'INTEGER'>[]|
 
 
 **Note:-**
 
-   Empty list should contains the type of the list, passed as string in angular braces[<>].
+   Empty list should contains the type of the list, passed as string in angular braces.
