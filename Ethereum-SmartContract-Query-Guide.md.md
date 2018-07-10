@@ -44,7 +44,7 @@ Code snippet-
 
 **Note:-**
 
-    "AND WITHASYNC true" is optional, if true, will return the compatible future else it will return object value.
+    "AND WITHASYNC true" is optional, if true, will return the compatible future else it will return object value which contains address of smart contract.
 
 **Note:-**
 
@@ -73,7 +73,7 @@ Code snippet:
 
 # CALL
 
-Now you can and deploy your smart contract:
+Now you can and call any of your smart contract function:
 
 Code snippet-
 
@@ -108,3 +108,17 @@ Code snippet:
         	Thread.sleep(1000);
     	}
     }
+
+### Parameter List
+
+| DataType      | Parameter     | Empty  | Example |
+| ------------- |:-------------:| :-----:| ------: |
+| String      		      | '<string>' | ''    | 'NewContract' |
+| [Integer,BIGINTEGER,NUMBER] | <value>    |   0   | 123 |
+| Bytes 		      | HEX('<HEX_VALUE>') | HEX('')  | HEX('0x123') |
+| List 			      | [<comma_seperated_parameters>]      |    <'<DATA_TYPE>'>[] | [1,2,3] / <'INTEGER'>[]|
+
+
+**Note:-**
+
+   Empty list should contains the type of the list, passed as string in angular braces[<>].
