@@ -12,7 +12,6 @@ Clauses supported with smart contract query are :
 **Note:** Any smart contract interaction required keystore path and password passed as property while making connection.
 
 # Create Java Wrapper Class
-============================
 
 To create the Java Wrapper class you need to follow these steps
 
@@ -36,7 +35,6 @@ Code snippet-
 
 
 # DEPLOY
-===========
 
 Now you can and deploy your smart contract:
 
@@ -74,7 +72,6 @@ Code snippet:
     }
 
 # CALL
-===========
 
 Now you can and deploy your smart contract:
 
