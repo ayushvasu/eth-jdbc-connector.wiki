@@ -99,10 +99,10 @@ Support types
 | ------------- |:-------------:| :-----:| ------------: |
 | String        | '\<string\>'  |  ''    | 'NewContract' |
 | Integer       | \<value\>     |  0     |  123          |
-| BIGINTEGER    | \<value\>     |  0     |  123          |
-| BOOLEAN 	| \<value\>     |  NA    |  true/false   |
+| Biginteger    | \<value\>     |  0     |  123          |
+| Boolean 	| \<value\>     |  NA    |  true/false   |
 | Bytes 	| HEX('<HEX_VALUE>') | HEX('')  | HEX('0x123') |
-| List 		| [comma_seperated_parameters]      |    <'DataType'>[] | [1,2,3] / <'INTEGER'>[]|
+| List 		| [comma_seperated_parameters]      |   <'datatype'>[] | [1,2,3] / <'INTEGER'>[]|
 
 
 **Note:** Empty list should contains the type of the list, passed as string in angular braces.
