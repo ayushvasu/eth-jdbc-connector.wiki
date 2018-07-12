@@ -15,13 +15,13 @@ Clauses supported with smart contract query are :
 
 To create the Java Wrapper class you need to follow these steps
 
-## 1. CREATE API AND BINARY
+### 1. CREATE API AND BINARY
 
 To generate the wrapper code, compile your smart contract:
 
     $ solc --bin --abi --optimize --overwrite -o <outputDirectory> <solCFileName>
 
-## 2. CREATE JAVA WRAPPER
+### 2. CREATE JAVA WRAPPER
 
 Then generate the wrapper code using web3j’s [Command Line Tools:](https://web3j.readthedocs.io/en/latest/command_line.html)
 
