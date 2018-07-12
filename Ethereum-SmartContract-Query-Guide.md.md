@@ -23,7 +23,7 @@ To generate the wrapper code, compile your smart contract:
 
 ### 2. CREATE JAVA WRAPPER
 
-Then generate the wrapper code using web3j’s [Command Line Tools:](https://web3j.readthedocs.io/en/latest/command_line.html)
+Then generate the wrapper code using web3j’s [Command Line Tools:](https://web3j.readthedocs.io/en/latest/command_line.html) (Version 3.4.0 or above)
 
     $ web3j solidity generate <inputDirectory>/<filename>.bin <inputDirectory>/<filename>.abi -o <DEV_HOME>/src/main/java -p <packageName>
 
