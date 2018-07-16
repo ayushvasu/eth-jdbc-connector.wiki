@@ -1,6 +1,6 @@
 # Query Smart Contract
 
-Clauses supported with smart contract query are :
+Features supported with smart contract query are : 
 
 - DEPLOY
 - CALL
@@ -95,14 +95,14 @@ Comma separated values.
 
 Support types
 
-| DataType      | Parameter     | Empty  | Example       |
-| ------------- |:-------------:| :-----:| ------------: |
-| String        | '\<string\>'  |  ''    | 'NewContract' |
-| Integer       | \<value\>     |  0     |  123          |
-| Biginteger    | \<value\>     |  0     |  123          |
-| Boolean 	| \<value\>     |  NA    |  true/false   |
-| Bytes 	| HEX('<HEX_VALUE>') | HEX('')  | HEX('0x123') |
-| List 		| [comma_seperated_parameters]      |   <'datatype'>[] | [1,2,3] / <'INTEGER'>[]|
+| DataType      |  Example       |
+| ------------- |:-------------:| 
+| String        |  'Jhon', 'Voter1', '' |
+| Integer       |   123, 1994, 0          |
+| Biginteger    |   123, 192345, 0          |
+| Boolean 	|   true/false   |
+| Bytes 	|  HEX('0x123'), HEX('0xa2'), HEX('') |
+| List 		|  ['Jhon','TOM'], [true, false], [1,2,3], <'INTEGER'>[]|
 
 
 **Note:** Empty list should contains the type of the list, passed as string in angular braces.
