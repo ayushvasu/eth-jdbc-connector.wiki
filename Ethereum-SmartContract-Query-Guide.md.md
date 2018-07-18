@@ -1,6 +1,6 @@
 # Query Smart Contract
 
-Features supported with smart contract query are : 
+These are the features supported by driver : 
 
 - DEPLOY
 - CALL
