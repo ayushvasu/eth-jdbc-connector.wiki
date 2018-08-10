@@ -19,7 +19,7 @@ and use addBatch method to add the query statement. "executeBatch" method will i
     int[] output = stmt.executeBatch(); 
  "executeBatch" will return Array of int as output, and its values will be according to jdbc standard. For example -3 for EXECUTION_FAILED.
  
- **Note:** You can not rollback the transaction one it started. 
+ **Note:** You can not rollback the transaction once it started. 
  
  **Note:** You can set setContinueBatchOnError to true, for not brake the transaction if any error occur in between. 
     
