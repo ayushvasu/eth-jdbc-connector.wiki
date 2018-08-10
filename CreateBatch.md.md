@@ -1,4 +1,4 @@
-# Query Smart Contract
+# Create Batch
 
 To initiate the multiple insert transactions at once, you need to create jdbc statement object
 and use addBatch method to add the query statement. "executeBatch" method will initiate the transaction.
