@@ -5,7 +5,7 @@ These are the features supported by driver :
 - DEPLOY
 - CALL
 
-**Note:** DEPLOY and CALL query needs java wrapper class of the smart contract.
+**Note:** DEPLOY and CALL query need java wrapper class of the smart contract.
 
 **Note:** CALL query also needs address where smart contract is deployed on the blockchain.
 
@@ -36,7 +36,7 @@ Now you can and deploy your smart contract:
 
 **Note:** "AND WITHASYNC true" is optional, if true, will return the compatible future else it will return object value which contains address of smart contract.
 
-**Note:** <classpath_wrapper_class> should be the classpath of the wrapper class and it should be included in classpath of you project.
+**Note:** <classpath_wrapper_class> is the classpath of the wrapper class and it should be included in classpath of you project.
 
 **Examples:**
 
@@ -59,7 +59,7 @@ Now you can and deploy your smart contract:
 
 # CALL
 
-Now you can and call any of your smart contract function:
+Now you can call any of smart-contract's function:
 
     CALL <funtionName> (<parameterList>) USE SMARTCONTRACT '<classpath_java_wrapper>' WITH ADDRESS '<smartcontract_address_in_BlockChain>' AND WITHASYNC true
 
@@ -91,9 +91,9 @@ Now you can and call any of your smart contract function:
 
 ### Parameter List
 
-Comma separated values.
+Comma separated values of arguments.
 
-Support types
+Supported types
 
 | DataType      |  Example       |
 | ------------- |:-------------:| 
@@ -105,6 +105,6 @@ Support types
 | List 		|  ['Jhon','TOM'], [true, false], [1,2,3], <'INTEGER'>[]|
 
 
-**Note:** Empty list should contains the type of the list, passed as string in angular braces.
+**Note:** Empty list must have the type of the list, passed as string in angular braces.
 
 **Note:** List should contains same type of data values.
