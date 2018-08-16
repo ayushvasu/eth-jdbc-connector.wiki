@@ -21,7 +21,7 @@ To use Ethereum Spark connector in a maven project, add the following maven depe
   </dependency>
   ```
   
-  ###Creating the RDD and DataFrame with eth-spark-connector
+  ## Creating the RDD and Data Frame with eth-spark-connector
   
   To get etheruem table in spark you need to follow these steps
   
@@ -52,7 +52,7 @@ To use Ethereum Spark connector in a maven project, add the following maven depe
      val df = spark.read.format("org.apache.spark.sql.eth").options(option).load()    
      ```
         
-  ###Saving DataFrame to initiate insert transaction
+  ## Saving Data Frame to initiate insert transaction
   
   Data Frame which you want to store should have two values first for address and second for ether value to transfer.
   
