@@ -35,7 +35,7 @@ To use Ethereum Spark connector in a maven project, add the following maven depe
 
       **Note:** Second argument is fetchSizeInRows per partition. For example Some(1000) or None
      
-      **Note:** Third argument is sql query. Give where clause for shorter output.
+      **Note:** Third argument is sql query. Give where clause for smaller output.
       
       **Note:** "org.apache.spark.sql.eth.EthSpark.implicits" for DefaultPartition implicits
                     
