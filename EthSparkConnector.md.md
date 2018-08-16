@@ -21,7 +21,7 @@ To use Ethereum Spark connector in a maven project, add the following maven depe
   </dependency>
   ```
   
-  ##Creating the RDD and DataFrame with eth-spark-connector
+  ###Creating the RDD and DataFrame with eth-spark-connector
   
   To get etheruem table in spark you need to follow these steps
   
@@ -41,13 +41,27 @@ To use Ethereum Spark connector in a maven project, add the following maven depe
                     
   2. Load Rdd with EthSpark Or use spark session to load data frame
     
-        ```
-        #Create RDD
-        val rdd = EthSpark.load[Row](<sparkContext>, readConf, Map("url" -> <JDBC CONNECTION STRING>))
-        ```
+     ```
+     #Create RDD
+     val rdd = EthSpark.load[Row](<sparkContext>, readConf, Map("url" -> <JDBC CONNECTION STRING>))
+     ```
     
-        ```
-        #Create DataFrame
-        val option = readConf.asOptions() ++ Map("url" -> "jdbc:blkchn:ethereum://127.0.0.1:8545")
-        val df = spark.read.format("org.apache.spark.sql.eth").options(option).load()    
-        ```
+     ```
+     #Create DataFrame
+     val option = readConf.asOptions() ++ Map("url" -> "jdbc:blkchn:ethereum://127.0.0.1:8545")
+     val df = spark.read.format("org.apache.spark.sql.eth").options(option).load()    
+     ```
+        
+  ###Saving DataFrame to initiate insert transaction
+  
+  Data Frame which you want to store should have two values first for address and second for ether value to transfer.
+  
+    var dataFrameToStore = spark.createDataFrame(Seq(
+              ("<address>", <ethers>),
+              ("<address>", <ethers>)
+            )).toDF("address", "value_in_ether")
+            
+    EthSpark.save(dataFrameToStore, Map(
+              "url" -> "jdbc:blkchn:ethereum://127.0.0.1:8545",
+              "KEYSTORE_PATH" -> "<Path To Keystore>",
+              "KEYSTORE_PASSWORD" -> "<password>"))
