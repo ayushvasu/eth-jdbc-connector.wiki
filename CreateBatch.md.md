@@ -1,4 +1,4 @@
-# Create Batch
+# Query Smart Contract
 
 To initiate the multiple insert transactions at once, you need to create jdbc statement object
 and use addBatch method to add the query statement. "executeBatch" method will initiate the transaction.
@@ -17,12 +17,6 @@ and use addBatch method to add the query statement. "executeBatch" method will i
     stmt.addBatch(query8);
     
     int[] output = stmt.executeBatch(); 
- "executeBatch" will return Array of int as output, and its values will be according to jdbc standard. For example -3 for EXECUTION_FAILED.
+ "executeBatch" will return Array of int as output, and its values will be according to jdbc standard. For example -3 for "EXECUTION_FAILED" OR 1 for "SUCCESS".
  
- **Note:** You can not rollback the transaction once it started. 
- 
- **Note:** You can set setContinueBatchOnError to true, for not brake the transaction if any error occur in between. 
-    
-    Statement stmt = conn.createStatement();
-    
-    ((EthStatement) stmt).setContinueBatchOnError(true);
+ **Note:** You can not rollback the transaction one it started.
