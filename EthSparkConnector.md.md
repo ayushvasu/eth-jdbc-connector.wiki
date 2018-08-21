@@ -57,12 +57,12 @@ To use Ethereum Spark connector in a maven project, add the following maven depe
         
   ## Saving Data Frame to initiate insert transaction
   
-  Data Frame which you want to store should have two values first for address and second for ether value to transfer.
+  Data Frame which you want to store should have four values first for address, second for ether value to transfer, third for unit and fourth for async.
   
     var dataFrameToStore = spark.createDataFrame(Seq(
-              ("<address>", <ethers>),
-              ("<address>", <ethers>)
-            )).toDF("address", "value_in_ether")
+              ("<address>", <ethers>, <unit>, <async>),
+              ("<address>", <ethers>, <unit>, <async>)
+            )).toDF("toaddress", "value", "unit", "async")
             
     EthSpark.save(dataFrameToStore, Map(
               "url" -> "jdbc:blkchn:ethereum://127.0.0.1:8545",
