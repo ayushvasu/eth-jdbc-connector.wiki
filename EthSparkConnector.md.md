@@ -57,7 +57,7 @@ To use Ethereum Spark connector in a maven project, add the following maven depe
         
   ## Saving Data Frame to initiate insert transaction
   
-  Data Frame which you want to store should have four values first for address, second for ether value to transfer, third for unit and fourth for async.
+  Data Frame which you want to store should have four values first for address, second for value to transfer, third for unit and fourth for async.
   
     var dataFrameToStore = spark.createDataFrame(Seq(
               ("<address>", <ethers>, <unit>, <async>),
