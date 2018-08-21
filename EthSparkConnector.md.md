@@ -1,6 +1,6 @@
 # Ethereum Spark Connector
 
-This library lets you expose ethereum tables provided by eth-jdbc-driver as Spark RDDs, lets you select large number of block range is distributed environment, and execute arbitrary SQL queries in your Spark applications.
+This library lets you expose ethereum tables provided by eth-jdbc-driver as Spark RDDs, lets you select large number of block range in distributed environment, and execute arbitrary SQL queries in your Spark applications.
 
 Building ethereum-spark-connector
 ==========================
