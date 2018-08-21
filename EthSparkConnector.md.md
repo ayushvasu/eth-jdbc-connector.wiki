@@ -31,11 +31,14 @@ To use Ethereum Spark connector in a maven project, add the following maven depe
       
       val readConf = ReadConf(<splitCount>, <fetchSizeInRows>, "select * from block")
       ```
+      
       **Note:** First argument is splitCount(number of partition). For example Some(10) or None
 
       **Note:** Second argument is fetchSizeInRows per partition. For example Some(1000) or None
      
       **Note:** Third argument is sql query. Give where clause for smaller output.
+      
+      **Note:** Give only simple select query with where clause while making readConf object. Don't use aggregate function and other JDBC driver features.
       
       **Note:** "org.apache.spark.sql.eth.EthSpark.implicits" for DefaultPartition implicits
                     
