@@ -13,7 +13,7 @@ Building ethereum-spark-connector
 
 To use Ethereum Spark connector in a maven project, add the following maven dependency in your project:
   
-  ```
+  ```XML
   <dependency>
     <groupId>com.impetus.eth</groupId>
     <artifactId>eth-spark-connector</artifactId>
@@ -38,18 +38,18 @@ To use Ethereum Spark connector in a maven project, add the following maven depe
      
       **Note:** Third argument is sql query. Give where clause for smaller output.
       
-      **Note:** Use simple eth jdbc query with where clause, try to omit out group by and aggregation function, such as sum and count, for unexpected output.
+      **Note:** *Use simple eth jdbc query with where clause, try to omit out group by and aggregation function, such as sum and count, for unexpected output.*
       
       **Note:** "org.apache.spark.sql.eth.EthSpark.implicits" for DefaultPartition implicits
                     
   2. Load Rdd with EthSpark Or use spark session to load data frame
     
-     ```
+     ```scala
      #Create RDD
      val rdd = EthSpark.load[Row](<sparkContext>, readConf, Map("url" -> <JDBC CONNECTION STRING>))
      ```
     
-     ```
+     ```scala
      #Create DataFrame
      val option = readConf.asOptions() ++ Map("url" -> "jdbc:blkchn:ethereum://127.0.0.1:8545")
      val df = spark.read.format("org.apache.spark.sql.eth").options(option).load()    
@@ -57,8 +57,9 @@ To use Ethereum Spark connector in a maven project, add the following maven depe
         
   ## Saving Data Frame to initiate insert transaction
   
-  Data Frame which you want to store should have four values first for address, second for value to transfer, third for unit and fourth for async.
-  
+  Data Frame which you want to store should have four values first for address, second for ether value to transfer, third for unit and fourth for async.
+
+   ```scala
     var dataFrameToStore = spark.createDataFrame(Seq(
               ("<address>", <ethers>, <unit>, <async>),
               ("<address>", <ethers>, <unit>, <async>)
@@ -68,3 +69,4 @@ To use Ethereum Spark connector in a maven project, add the following maven depe
               "url" -> "jdbc:blkchn:ethereum://127.0.0.1:8545",
               "KEYSTORE_PATH" -> "<Path To Keystore>",
               "KEYSTORE_PASSWORD" -> "<password>"))
+   ```
