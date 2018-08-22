@@ -26,7 +26,7 @@ To use Ethereum Spark connector in a maven project, add the following maven depe
   To get etheruem table in spark you need to follow these steps
   
   1. Create the ReadConf object
-      ```
+      ```scala
       import org.apache.spark.sql.eth.EthSpark.implicits._
       
       val readConf = ReadConf(<splitCount>, <fetchSizeInRows>, "select * from block")
