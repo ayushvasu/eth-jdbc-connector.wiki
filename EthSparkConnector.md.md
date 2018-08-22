@@ -46,7 +46,7 @@ To use Ethereum Spark connector in a maven project, add the following maven depe
     
      ```scala
      #Create RDD
-     val rdd = EthSpark.load[Row](<sparkContext>, readConf, Map("url" -> <JDBC CONNECTION STRING>))
+     val rdd = EthSpark.load[Row](<sparkContext>, readConf, Map("url" -> "jdbc:blkchn:ethereum://127.0.0.1:8545"))
      ```
     
      ```scala
