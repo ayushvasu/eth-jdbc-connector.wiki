@@ -38,7 +38,7 @@ To use Ethereum Spark connector in a maven project, add the following maven depe
      
       **Note:** Third argument is sql query. Give where clause for smaller output.
       
-      **Note:** Give only simple select query with where clause while making readConf object. Don't use aggregate function and other JDBC driver features.
+      **Note:** Use simple eth jdbc query with where clause, try to omit out group by and aggregation function, such as sum and count, for unexpected output.
       
       **Note:** "org.apache.spark.sql.eth.EthSpark.implicits" for DefaultPartition implicits
                     
