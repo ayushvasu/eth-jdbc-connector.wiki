@@ -21,4 +21,4 @@ and use addBatch method to add the query statement. "executeBatch" method will i
 
  "executeBatch" will return Array of int as output, and its values will be according to jdbc standard. For example -3 for "EXECUTION_FAILED" OR 1 for "SUCCESS".
  
- **Note:** You can not rollback the transaction one it started. 
+ **Note:** You can not rollback the transaction once it started. 
