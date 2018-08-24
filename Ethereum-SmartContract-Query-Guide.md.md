@@ -15,11 +15,11 @@ These are the Smart Contract features supported by driver :
 
 To create the Java Wrapper class you need to follow these steps
 
-### 1. CREATE API AND BINARY
+### 1. CREATE ABI AND BINARY
 
 To generate the wrapper code, compile your smart contract:
 ```bash
-$ solc --bin --abi --optimize --overwrite -o <outputDirectory> <solCFileName>
+$ solc --bin --abi --optimize --overwrite -o <outputDirectory> <solFileName>
 ```
 ### 2. CREATE JAVA WRAPPER
 
