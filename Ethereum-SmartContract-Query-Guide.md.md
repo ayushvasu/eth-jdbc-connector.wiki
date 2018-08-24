@@ -63,7 +63,7 @@ Now you can call any of smart-contract's function:
 ```sql
 CALL <funtionName> (<parameterList>) USE SMARTCONTRACT '<classpath_java_wrapper>' WITH ADDRESS '<smartcontract_address_in_BlockChain>' AND WITHASYNC true
 ```
-**Note:** "AND WITHASYNC true" is optional, if true, will return the compatible future else it will return object value.
+**Note:** "AND WITHASYNC true" is optional, if true, will return the CompletableFuture else it will return object value.
 
 
 **Examples:**
