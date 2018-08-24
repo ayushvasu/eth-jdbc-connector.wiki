@@ -1,6 +1,6 @@
 # Query Smart Contract
 
-These are the features supported by driver : 
+These are the Smart Contract features supported by driver : 
 
 - DEPLOY
 - CALL
@@ -100,7 +100,7 @@ Supported types
 | String        |  'Jhon', 'Voter1', '' |
 | Integer       |   123, 1994, 0          |
 | Biginteger    |   123, 192345, 0          |
-| Boolean 	|   true/false   |
+| Boolean 	|   true, false   |
 | Bytes 	|  HEX('0x123'), HEX('0xa2'), HEX('') |
 | List 		|  ['Jhon','Tom'], [true, false], [1,2,3], <'INTEGER'>[]|
 
