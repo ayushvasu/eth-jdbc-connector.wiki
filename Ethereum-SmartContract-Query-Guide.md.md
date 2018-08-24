@@ -34,7 +34,7 @@ Now you can and deploy your smart contract:
 ```sql
 DEPLOY SMARTCONTRACT '<classpath_java_wrapper>'(<parameterList>) AND WITHASYNC true
 ```
-**Note:** "AND WITHASYNC true" is optional, if true, will return the compatible future else it will return object value which contains address of smart contract.
+**Note:** "AND WITHASYNC true" is optional, if true, will return the CompletableFuture else it will return object value which contains address of smart contract.
 
 **Note:** <classpath_wrapper_class> is the classpath of the wrapper class and it should be included in classpath of you project.
 
