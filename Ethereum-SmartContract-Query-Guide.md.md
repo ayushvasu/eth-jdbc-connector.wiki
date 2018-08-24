@@ -36,7 +36,7 @@ DEPLOY SMARTCONTRACT '<classpath_java_wrapper>'(<parameterList>) AND WITHASYNC t
 ```
 **Note:** "AND WITHASYNC true" is optional, if true, will return the CompletableFuture else it will return object value which contains address of smart contract.
 
-**Note:** <classpath_wrapper_class> is the classpath of the wrapper class and it should be included in classpath of you project.
+**Note:** <classpath_wrapper_class> is the classpath of the wrapper class, and this classpath should present in your project.
 
 **Examples:**
 ```java
